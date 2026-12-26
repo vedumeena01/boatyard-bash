@@ -1,9 +1,9 @@
-# ⛵ Annapolis Boatyard Bash — Official Event Website
+# ⛵ Annapolis Boatyard Bash — Event Website
 
 > **A Benefit for Annapolis Public Schools**  
 > Friday, October 23, 2026 • 6:00 PM – 9:00 PM • Annapolis Marina
 
-An elegant, modern, responsive one-page website built to announce, celebrate, and gather RSVPs for the Annapolis Boatyard Bash — an evening on the water featuring live acoustic music, local Chesapeake bites, drinks, and a silent charity auction benefiting local students and classrooms.
+An elegant, modern, responsive one-page website built to announce and celebrate the Annapolis Boatyard Bash — an evening on the water featuring live acoustic music, local Chesapeake bites, drinks, and a silent charity auction benefiting local students and classrooms.
 
 ---
 
@@ -11,7 +11,7 @@ An elegant, modern, responsive one-page website built to announce, celebrate, an
 
 - **Panoramic Waterfront Hero**: High-resolution maritime photography with crisp typographic hierarchy and direct RSVP triggers.
 - **Event Information Grid**: Clear cards breaking down location, date, mission, admission, and school beneficiary information.
-- **Interactive RSVP Modal**: Frictionless form allowing guests to reserve their spots with instant validation and dynamic toast confirmation.
+- **RSVP Form (front-end demo)**: Pop-up form with validation and an on-screen confirmation. It does not store or send responses yet, so it needs a backend or form service before real use.
 - **Evening Schedule Timeline**: Hour-by-hour breakdown from sunset arrivals to auction close.
 - **Interactive FAQ Accordion**: Expandable answers to common questions about parking, admission, dress code, and families.
 - **100% Mobile Responsive**: Tested and optimized across smartphone, tablet, and desktop screens.
@@ -30,7 +30,7 @@ An elegant, modern, responsive one-page website built to announce, celebrate, an
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/your-username/boatyard-bash.git
+   git clone https://github.com/vedumeena01/boatyard-bash.git
    cd boatyard-bash
    ```
 2. Open `index.html` in any web browser:
@@ -55,4 +55,4 @@ Contributions and ideas are welcome!
 
 ## 📄 License
 
-Distributed under the MIT License.
+Distributed under the MIT License. See [LICENSE](LICENSE).
